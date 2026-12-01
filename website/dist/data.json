@@ -1,0 +1,207 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "At 10% cache, the fault ratio GCLOCK over LAC is 1.213 with the released code's MaxDist rule and 1.015 with the rule written in Section 3.4.",
+   "display_values": [
+    "10%",
+    "1.213",
+    "1.015",
+    "3.4"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The difference is 0.199 (95% interval 0.195 to 0.203) against a preregistered margin of 0.02, positive in 10 of 10 blocks of 5,000 queries.",
+   "display_values": [
+    "0.199",
+    "95%",
+    "0.195",
+    "0.203",
+    "0.02",
+    "10 of 10",
+    "5,000"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "With the code rule our GCLOCK over LAC ratios are 1.119, 1.213, 1.399 and 1.352 at 5, 10, 20 and 30% cache, against about 1.10, 1.20, 1.38 and 1.34 read from Figure 7a.",
+   "display_values": [
+    "1.119",
+    "1.213",
+    "1.399",
+    "1.352",
+    "5",
+    "10",
+    "20",
+    "30%",
+    "1.10",
+    "1.20",
+    "1.38",
+    "1.34",
+    "7a"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "With the Section 3.4 rule the ratio is 1.010, 1.015, 1.015 and 0.997 at 5, 10, 20 and 30% cache.",
+   "display_values": [
+    "3.4",
+    "1.010",
+    "1.015",
+    "0.997",
+    "5",
+    "10",
+    "20",
+    "30%"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "D at 5, 20 and 30% cache is 0.109, 0.384 and 0.354, each interval above 0.02.",
+   "display_values": [
+    "5",
+    "20",
+    "30%",
+    "0.109",
+    "0.384",
+    "0.354",
+    "0.02"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Mean SET at hand passes is 0.0024, 0.0013, 0.0008 and 0.0007 under the Section 3.4 rule and 0.423, 0.366, 0.334 and 0.422 under the code rule.",
+   "display_values": [
+    "0.0024",
+    "0.0013",
+    "0.0008",
+    "0.0007",
+    "3.4",
+    "0.423",
+    "0.366",
+    "0.334",
+    "0.422"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Fault counts at 10% cache over 50,000 queries: GCLOCK 121,921, LAC with the code rule 100,479, LAC with the Section 3.4 rule 120,172.",
+   "display_values": [
+    "10%",
+    "50,000",
+    "121,921",
+    "100,479",
+    "120,172",
+    "3.4"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "At 30% cache, LAC with the Section 3.4 rule has 63,703 faults against 63,521 for GCLOCK.",
+   "display_values": [
+    "30%",
+    "3.4",
+    "63,703",
+    "63,521"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun reproduced every fault count exactly in 12 of 12 configurations.",
+   "display_values": [
+    "12 of 12"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "An independent validator passed 152 of 152 checks on the run and rejected 6 of 6 planted corruptions.",
+   "display_values": [
+    "152 of 152",
+    "6 of 6"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "This is a Python reimplementation checked against the paper's figure, not against the authors' C++ binary, on one graph (AMAZON), one query type (FR-ALL) and page faults only.",
+   "display_values": []
+  },
+  {
+   "id": "C12",
+   "text": "Cross-checking against the C++ simulator, other graphs, other query types and the Neo4j results are unrun.",
+   "display_values": []
+  }
+ ],
+ "cases": [
+  {
+   "size": "5",
+   "pages": 205,
+   "ratio_code": "1.119",
+   "ratio_text": "1.010",
+   "diff": "0.109",
+   "set_code": "0.423",
+   "set_text": "0.0024",
+   "set_code_num": 0.423,
+   "set_text_num": 0.0024,
+   "figure_7a": "1.10",
+   "verdict_blocks": "10 of 10",
+   "faults": {}
+  },
+  {
+   "size": "10",
+   "pages": 410,
+   "ratio_code": "1.213",
+   "ratio_text": "1.015",
+   "diff": "0.199",
+   "set_code": "0.366",
+   "set_text": "0.0013",
+   "set_code_num": 0.366,
+   "set_text_num": 0.0013,
+   "figure_7a": "1.20",
+   "verdict_blocks": "10 of 10",
+   "faults": {
+    "gclock": "121,921",
+    "lac_code": "100,479",
+    "lac_text": "120,172"
+   },
+   "ci95": [
+    "0.195",
+    "0.203"
+   ]
+  },
+  {
+   "size": "20",
+   "pages": 820,
+   "ratio_code": "1.399",
+   "ratio_text": "1.015",
+   "diff": "0.384",
+   "set_code": "0.334",
+   "set_text": "0.0008",
+   "set_code_num": 0.334,
+   "set_text_num": 0.0008,
+   "figure_7a": "1.38",
+   "verdict_blocks": "10 of 10",
+   "faults": {}
+  },
+  {
+   "size": "30",
+   "pages": 1229,
+   "ratio_code": "1.352",
+   "ratio_text": "0.997",
+   "diff": "0.354",
+   "set_code": "0.422",
+   "set_text": "0.0007",
+   "set_code_num": 0.422,
+   "set_text_num": 0.0007,
+   "figure_7a": "1.34",
+   "verdict_blocks": "10 of 10",
+   "faults": {
+    "gclock": "63,521",
+    "lac_text": "63,703"
+   }
+  }
+ ],
+ "data_sha256": "45ad63671e8f90ef218cf1bb6923942299228372dcff962ea5aa7904e73807ff"
+}

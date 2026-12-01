@@ -1,0 +1,16 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T18:57:56+0530",
+ "files": {
+  "PROTOCOL.md": "d53daa5ca39f08e5c3809e0d0063a0bb912104e8e4ad268990755f1d7634fe49",
+  "environment/pyproject.toml": "76b98dc314ac3eb1d984e7eea7865a7a3639b01b94b080d62457c79bf51891d8",
+  "environment/uv.lock": "331863d3f83e9f1e60cafd7f3499b4e3c06c81ae3384f62c880170717f006aae",
+  "scripts/analyze.py": "0e6b42ceea84202cd219ff62d9d4633950c300a69c3f324c0afd82254b106ce1",
+  "scripts/common.py": "8113757616d2410d3dbf7b70afa683c7267620453e75b6b270a592bf04f017ec",
+  "scripts/eval_worker.py": "b53efba66c6d88fe27e7214a4d568fe7731a8967c45e31759c3fe751be3360e3",
+  "scripts/run_eval.py": "1c75402288623f8c2d5700d6a693fb4221415f9123e9e552311f13ad4f065e8d",
+  "src/lacsim.py": "1c4a5a23f97ec65f05297fc3cb19eb1a804f33bdcdf88f65dd707d7974bc7a0f",
+  "tests/test_lacsim.py": "2dffc5d95dbcbf8fdd7a37a343533dd3b1b473afa25d7f5daaed96018fce0ac1",
+  "tests/test_runners.py": "a8bb1511aa00a37af49a74dcbf0c49d8b0b0f666a6d7f27dc8aa5dc505a35c7b"
+ }
+}

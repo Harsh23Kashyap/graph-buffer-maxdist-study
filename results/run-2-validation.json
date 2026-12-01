@@ -1,0 +1,741 @@
+{
+ "validator": "validate/validate_run.py",
+ "run": "run-2",
+ "inputs": {
+  "results/runs/run-2/results.json": "74a72db917a9f0c592f68fc09ae537b0abdd904d123ae1c85e8b54e008868d3d",
+  "results/runs/run-2/progress.jsonl": "8f988ca46e576693bfd0dd05b8248996736dadcafee34ec5fbe700e4bea07c7e",
+  "results/runs/run-2/receipts/gclock-none-10.json.gz": "5f9086d6f0a531c0510c376a54bc22a69d90dbd9b0d911dfc6a89d8c2b18c4f6",
+  "results/runs/run-2/receipts/gclock-none-20.json.gz": "de262ce618f4680d1bd4bc27eb5dbd8f35f9f7db4b0da2ded8ecda5f940d0485",
+  "results/runs/run-2/receipts/gclock-none-30.json.gz": "6bc47a6ae73900a59b766f287254d79490c5b6c22b8a29feba0fdbe4eb99cdc7",
+  "results/runs/run-2/receipts/gclock-none-5.json.gz": "1f08292b9f040940c43200f0317ae67e5779a55db6069d63410122d9df3bb96d",
+  "results/runs/run-2/receipts/lac-code-10.json.gz": "0435adc15c64497603bcd8701932d570d1ee2a785d3fd08628dce40a66f58304",
+  "results/runs/run-2/receipts/lac-code-20.json.gz": "5112e81bf5f501d39a98f626838e4317cc4afc25e91270af9bd385766017aa15",
+  "results/runs/run-2/receipts/lac-code-30.json.gz": "764e7fb9a38a623753671fa4c7a50932b37c4e2415f18aca25fa17c4a4cc9ad6",
+  "results/runs/run-2/receipts/lac-code-5.json.gz": "7e3723638157de7b7cf5572590af06827b538e050131f0484ad6246d46a1a0f0",
+  "results/runs/run-2/receipts/lac-text-10.json.gz": "acc2c594f3dc177955f5b87e67fb47f3efbf5ffcb8e36c349f79a50a9140ac72",
+  "results/runs/run-2/receipts/lac-text-20.json.gz": "c9e0105d5c28e729467732f689dc32a3cfef0ca5bb20ad678f7294bb442a47d5",
+  "results/runs/run-2/receipts/lac-text-30.json.gz": "74502d859bfa3a508c6c604d10e2bf4fab6d1af94e4d963b178e6c0b48268f42",
+  "results/runs/run-2/receipts/lac-text-5.json.gz": "9fce3e2da5c8f3380ac14b69c995ccc23785d80bb68c84f52481839b63ec3117"
+ },
+ "passed": true,
+ "n_checks": 120,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "cohort is trace lines 0 to 49,999",
+   "ok": true,
+   "detail": "[0, 50000]"
+  },
+  {
+   "name": "10% capacity is 410 pages (PROTOCOL.md)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "block size 5,000",
+   "ok": true,
+   "detail": "5000"
+  },
+  {
+   "name": "membership: 12 configurations, each once",
+   "ok": true,
+   "detail": "12 rows, missing [], extra []"
+  },
+  {
+   "name": "row order matches the sealed config order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-5: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "gclock-none-5: per-block sum equals total misses",
+   "ok": true,
+   "detail": "143467 vs 143467"
+  },
+  {
+   "name": "gclock-none-5: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-5: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "205"
+  },
+  {
+   "name": "gclock-none-5: receipt command arguments match row",
+   "ok": true,
+   "detail": "['gclock', 'none', '5']"
+  },
+  {
+   "name": "gclock-none-5: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-5: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-5: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-5: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-code-5: per-block sum equals total misses",
+   "ok": true,
+   "detail": "128156 vs 128156"
+  },
+  {
+   "name": "lac-code-5: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-5: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "205"
+  },
+  {
+   "name": "lac-code-5: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.42263912870235093"
+  },
+  {
+   "name": "lac-code-5: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'code', '5']"
+  },
+  {
+   "name": "lac-code-5: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-5: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-5: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-5: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-text-5: per-block sum equals total misses",
+   "ok": true,
+   "detail": "142037 vs 142037"
+  },
+  {
+   "name": "lac-text-5: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-5: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "205"
+  },
+  {
+   "name": "lac-text-5: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.0024111326507857867"
+  },
+  {
+   "name": "lac-text-5: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'text', '5']"
+  },
+  {
+   "name": "lac-text-5: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-5: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-5: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-10: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "gclock-none-10: per-block sum equals total misses",
+   "ok": true,
+   "detail": "121921 vs 121921"
+  },
+  {
+   "name": "gclock-none-10: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-10: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "410"
+  },
+  {
+   "name": "gclock-none-10: receipt command arguments match row",
+   "ok": true,
+   "detail": "['gclock', 'none', '10']"
+  },
+  {
+   "name": "gclock-none-10: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-10: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-10: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-10: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-code-10: per-block sum equals total misses",
+   "ok": true,
+   "detail": "100479 vs 100479"
+  },
+  {
+   "name": "lac-code-10: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-10: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "410"
+  },
+  {
+   "name": "lac-code-10: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.36551192516727343"
+  },
+  {
+   "name": "lac-code-10: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'code', '10']"
+  },
+  {
+   "name": "lac-code-10: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-10: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-10: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-10: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-text-10: per-block sum equals total misses",
+   "ok": true,
+   "detail": "120172 vs 120172"
+  },
+  {
+   "name": "lac-text-10: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-10: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "410"
+  },
+  {
+   "name": "lac-text-10: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.001328276477767946"
+  },
+  {
+   "name": "lac-text-10: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'text', '10']"
+  },
+  {
+   "name": "lac-text-10: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-10: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-10: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-20: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "gclock-none-20: per-block sum equals total misses",
+   "ok": true,
+   "detail": "88557 vs 88557"
+  },
+  {
+   "name": "gclock-none-20: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-20: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "820"
+  },
+  {
+   "name": "gclock-none-20: receipt command arguments match row",
+   "ok": true,
+   "detail": "['gclock', 'none', '20']"
+  },
+  {
+   "name": "gclock-none-20: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-20: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-20: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-20: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-code-20: per-block sum equals total misses",
+   "ok": true,
+   "detail": "63288 vs 63288"
+  },
+  {
+   "name": "lac-code-20: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-20: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "820"
+  },
+  {
+   "name": "lac-code-20: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.3338019189188735"
+  },
+  {
+   "name": "lac-code-20: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'code', '20']"
+  },
+  {
+   "name": "lac-code-20: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-20: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-20: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-20: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-text-20: per-block sum equals total misses",
+   "ok": true,
+   "detail": "87278 vs 87278"
+  },
+  {
+   "name": "lac-text-20: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-20: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "820"
+  },
+  {
+   "name": "lac-text-20: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.0008111768343425084"
+  },
+  {
+   "name": "lac-text-20: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'text', '20']"
+  },
+  {
+   "name": "lac-text-20: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-20: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-20: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-30: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "gclock-none-30: per-block sum equals total misses",
+   "ok": true,
+   "detail": "63521 vs 63521"
+  },
+  {
+   "name": "gclock-none-30: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-30: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "1229"
+  },
+  {
+   "name": "gclock-none-30: receipt command arguments match row",
+   "ok": true,
+   "detail": "['gclock', 'none', '30']"
+  },
+  {
+   "name": "gclock-none-30: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-30: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gclock-none-30: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-30: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-code-30: per-block sum equals total misses",
+   "ok": true,
+   "detail": "46992 vs 46992"
+  },
+  {
+   "name": "lac-code-30: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-30: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "1229"
+  },
+  {
+   "name": "lac-code-30: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.42150802653697955"
+  },
+  {
+   "name": "lac-code-30: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'code', '30']"
+  },
+  {
+   "name": "lac-code-30: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-30: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-code-30: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-30: 10 blocks",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "lac-text-30: per-block sum equals total misses",
+   "ok": true,
+   "detail": "63703 vs 63703"
+  },
+  {
+   "name": "lac-text-30: counts are non-negative integers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-30: capacity is ceil(pct x 4096)",
+   "ok": true,
+   "detail": "1229"
+  },
+  {
+   "name": "lac-text-30: mean_set in [0, 1]",
+   "ok": true,
+   "detail": "0.000672799936334751"
+  },
+  {
+   "name": "lac-text-30: receipt command arguments match row",
+   "ok": true,
+   "detail": "['lac', 'text', '30']"
+  },
+  {
+   "name": "lac-text-30: receipt return code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-30: results row identical to receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lac-text-30: input hashes match FEASIBILITY.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "one receipt per configuration",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "name": "progress log: 12 entries, all return code 0",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "name": "one trace hash across all receipts",
+   "ok": true,
+   "detail": "['a82924c75d6996fb152d9728090818a8fd312b882c84b5fb83e637b7b5ff1f4f']"
+  },
+  {
+   "name": "mechanism 5%: mean SET text < 0.05 and code > 0.2",
+   "ok": true,
+   "detail": "text 0.0024, code 0.4226"
+  },
+  {
+   "name": "baseline 5%: ratio_code within 0.15 of Figure 7a",
+   "ok": true,
+   "detail": "1.119"
+  },
+  {
+   "name": "mechanism 10%: mean SET text < 0.05 and code > 0.2",
+   "ok": true,
+   "detail": "text 0.0013, code 0.3655"
+  },
+  {
+   "name": "baseline 10%: ratio_code within 0.15 of Figure 7a",
+   "ok": true,
+   "detail": "1.213"
+  },
+  {
+   "name": "mechanism 20%: mean SET text < 0.05 and code > 0.2",
+   "ok": true,
+   "detail": "text 0.0008, code 0.3338"
+  },
+  {
+   "name": "baseline 20%: ratio_code within 0.15 of Figure 7a",
+   "ok": true,
+   "detail": "1.399"
+  },
+  {
+   "name": "mechanism 30%: mean SET text < 0.05 and code > 0.2",
+   "ok": true,
+   "detail": "text 0.0007, code 0.4215"
+  },
+  {
+   "name": "baseline 30%: ratio_code within 0.15 of Figure 7a",
+   "ok": true,
+   "detail": "1.352"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two blocks within a row",
+   "rejected": true,
+   "failed_checks": [
+    "gclock-none-10: results row identical to receipt stdout"
+   ]
+  },
+  {
+   "name": "reorder two rows",
+   "rejected": true,
+   "failed_checks": [
+    "row order matches the sealed config order"
+   ]
+  },
+  {
+   "name": "score change: one fault added",
+   "rejected": true,
+   "failed_checks": [
+    "lac-code-10: results row identical to receipt stdout"
+   ]
+  },
+  {
+   "name": "membership change: drop one configuration",
+   "rejected": true,
+   "failed_checks": [
+    "membership: 12 configurations, each once",
+    "row order matches the sealed config order",
+    "recompute endpoint"
+   ]
+  },
+  {
+   "name": "label flip: code and text rules swapped",
+   "rejected": true,
+   "failed_checks": [
+    "row order matches the sealed config order",
+    "lac-text-10: results row identical to receipt stdout",
+    "lac-code-10: results row identical to receipt stdout",
+    "mechanism 10%: mean SET text < 0.05 and code > 0.2",
+    "baseline 10%: ratio_code within 0.15 of Figure 7a"
+   ]
+  },
+  {
+   "name": "input hash changed in a receipt",
+   "rejected": true,
+   "failed_checks": [
+    "gclock-none-10: input hashes match FEASIBILITY.md"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.19885088447081573,
+  "primary_ci95": [
+   0.19501685892753243,
+   0.20268491001409902
+  ],
+  "primary_verdict": "supported",
+  "by_size": {
+   "5": {
+    "ratio_code": 1.1194715815100347,
+    "ratio_text": 1.0100677992354106,
+    "diff_mean": 0.10941929223941807,
+    "ci95": [
+     0.10560846699822274,
+     0.1132301174806134
+    ],
+    "blocks": 10,
+    "blocks_positive": 10,
+    "verdict": "supported",
+    "mean_set_code": 0.42263912870235093,
+    "mean_set_text": 0.0024111326507857867
+   },
+   "10": {
+    "ratio_code": 1.2133978244210233,
+    "ratio_text": 1.0145541390673367,
+    "diff_mean": 0.19885088447081573,
+    "ci95": [
+     0.19501685892753243,
+     0.20268491001409902
+    ],
+    "blocks": 10,
+    "blocks_positive": 10,
+    "verdict": "supported",
+    "mean_set_code": 0.36551192516727343,
+    "mean_set_text": 0.001328276477767946
+   },
+   "20": {
+    "ratio_code": 1.3992700037921881,
+    "ratio_text": 1.0146543229679874,
+    "diff_mean": 0.3844633661503648,
+    "ci95": [
+     0.3729959948850082,
+     0.39593073741572143
+    ],
+    "blocks": 10,
+    "blocks_positive": 10,
+    "verdict": "supported",
+    "mean_set_code": 0.3338019189188735,
+    "mean_set_text": 0.0008111768343425084
+   },
+   "30": {
+    "ratio_code": 1.3517407218249915,
+    "ratio_text": 0.9971429916958385,
+    "diff_mean": 0.35428175162805225,
+    "ci95": [
+     0.3399893033333056,
+     0.3685741999227989
+    ],
+    "blocks": 10,
+    "blocks_positive": 10,
+    "verdict": "supported",
+    "mean_set_code": 0.42150802653697955,
+    "mean_set_text": 0.000672799936334751
+   }
+  }
+ }
+}

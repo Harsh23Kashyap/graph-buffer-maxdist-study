@@ -1,0 +1,12 @@
+{"policy": "gclock", "rule": "none", "pct": 5, "returncode": 0, "seconds": 2.466}
+{"policy": "lac", "rule": "code", "pct": 5, "returncode": 0, "seconds": 3.539}
+{"policy": "lac", "rule": "text", "pct": 5, "returncode": 0, "seconds": 35.686}
+{"policy": "gclock", "rule": "none", "pct": 10, "returncode": 0, "seconds": 2.589}
+{"policy": "lac", "rule": "code", "pct": 10, "returncode": 0, "seconds": 4.262}
+{"policy": "lac", "rule": "text", "pct": 10, "returncode": 0, "seconds": 74.854}
+{"policy": "gclock", "rule": "none", "pct": 20, "returncode": 0, "seconds": 2.204}
+{"policy": "lac", "rule": "code", "pct": 20, "returncode": 0, "seconds": 3.708}
+{"policy": "lac", "rule": "text", "pct": 20, "returncode": 0, "seconds": 97.391}
+{"policy": "gclock", "rule": "none", "pct": 30, "returncode": 0, "seconds": 3.337}
+{"policy": "lac", "rule": "code", "pct": 30, "returncode": 0, "seconds": 5.017}
+{"policy": "lac", "rule": "text", "pct": 30, "returncode": 0, "seconds": 135.11}

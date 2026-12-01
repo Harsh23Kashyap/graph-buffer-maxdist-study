@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-063-prefs"],
+  "steps": [
+    {"name": "choose 30% cache", "actions": [{"click": "[data-size='30']"}], "expect": [{"text": ["#evidence", "1\\.352"]}, {"text": ["#sheet-h", "30%"]}]},
+    {"name": "compare with 5% cache", "actions": [{"select": ["#compare", "5"]}], "expect": [{"text": ["#compare-out", "1\\.119"]}]},
+    {"name": "open limits", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

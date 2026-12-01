@@ -1,0 +1,102 @@
+{
+ "paper": {
+  "title": "Locality-Aware Cache Replacement Policy for Graph Traversals",
+  "version": "PVLDB 18(9) 2025, doi:10.14778/3746405.3746413 (author-hosted PDF)",
+  "url": "https://cs.uwaterloo.ca/~kdaudjee/LAC.pdf",
+  "pdf_sha256": "f328f3bc8a0bacb9aab91afb5e61b8f4a9d5671792463310f02f9719b1553bc0"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction (page 1 part)",
+  "3 Locality-aware cache management: cost functions, optimization formulation, lightweight heuristic, Algorithms 1 to 4",
+  "4 Experimental setup: 4.1 simulated setup, 4.2 Neo4j integration (text), 4.3 datasets, 4.4 workloads, 4.5 policies, 4.6 metrics",
+  "5.1 Parameter settings",
+  "5.2 Heuristic approximation (Table 2)",
+  "5.3.1 Latency improvement over GCLOCK (Figure 7, Figure 8)",
+  "6 Conclusions (read-only limitation, future work)"
+ ],
+ "pages_total": 13,
+ "pages_read": 9,
+ "pages_skimmed": 4,
+ "pages_read_list": [
+  1,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12
+ ],
+ "pages_skimmed_list": [
+  2,
+  3,
+  11,
+  13
+ ],
+ "figures_total": 13,
+ "figures_inspected": [
+  "Figure 7 (a) to (e), page 10, rendered as an image at 110 dpi",
+  "Figure 8 (a) and (b), page 10, rendered as an image",
+  "Table 1, page 8, text",
+  "Table 2, page 9, text"
+ ],
+ "code": {
+  "repo": "https://github.com/zeynepsaka/graphs-LAC",
+  "commit": "ab66d21a8d1cdc99d99936653867f707e9f19cd9",
+  "license": "none (no LICENSE file in the tree); private reference only",
+  "files_read": [
+   {
+    "path": "LAC/main.cpp",
+    "lines": 82
+   },
+   {
+    "path": "LAC/lac-gc.cpp",
+    "lines": 120
+   },
+   {
+    "path": "LAC/graph.cpp",
+    "lines": 26
+   },
+   {
+    "path": "LAC/README.md",
+    "lines": 40
+   },
+   {
+    "path": "LAC/run_LAC.sh",
+    "lines": 45
+   },
+   {
+    "path": "LAC/build.sh",
+    "lines": 1
+   },
+   {
+    "path": "LAC/datasets/README.md",
+    "lines": 1
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "LAC/Lac",
+   "reason": "prebuilt x86_64 binary from the repository; not run"
+  },
+  {
+   "path": "LAC/gclock.cpp, storage.cpp, cache.cpp, graph.cpp beyond fr_all",
+   "reason": "not yet read; needed before the Python GCLOCK and storage layout are written"
+  },
+  {
+   "path": "Sections 2, 5.3.2 (GRASP), 5.3.3 (other ordering), 5.4 (Neo4j)",
+   "reason": "not the reproduced result; skimmed only"
+  }
+ ],
+ "open_questions": [
+  "Paper Section 3.4 defines MaxDist as k minus s; Section 5.1.2 and lac-gc.cpp use round(log10(k minus s minus 1)). Which one produced Figure 7?",
+  "Figure 7 bar heights are read off the chart by eye (about 1.10, 1.20, 1.38, 1.34 for AMAZON FR-ALL at 5, 10, 20, 30 percent); no table gives exact values.",
+  "Are the Google Drive Gorder files fetchable without login, and what license covers them?",
+  "Misses are counted only after the cache is warm (lac-gc.cpp); the Python port must match this.",
+  "Figure 7 includes policy overhead in latency; the paper says overhead is negligible, so a fault ratio is the comparable quantity, but this is an approximation."
+ ]
+}

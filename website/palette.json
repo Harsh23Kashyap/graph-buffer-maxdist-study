@@ -1,0 +1,14 @@
+{"pairs": [
+ {"name": "text on page (light)", "fg": "#1d1b22", "bg": "#f6f5f1", "kind": "text"},
+ {"name": "muted on page (light)", "fg": "#57535f", "bg": "#f6f5f1", "kind": "text"},
+ {"name": "accent on page (light)", "fg": "#624095", "bg": "#f6f5f1", "kind": "text"},
+ {"name": "text-rule mark (light)", "fg": "#7a7682", "bg": "#f6f5f1", "kind": "ui"},
+ {"name": "button text on accent (light)", "fg": "#ffffff", "bg": "#624095", "kind": "text"},
+ {"name": "text on card (light)", "fg": "#1d1b22", "bg": "#ffffff", "kind": "text"},
+ {"name": "text on page (dark)", "fg": "#ecebef", "bg": "#16141b", "kind": "text"},
+ {"name": "muted on page (dark)", "fg": "#a9a4b3", "bg": "#16141b", "kind": "text"},
+ {"name": "accent on page (dark)", "fg": "#b9a3e3", "bg": "#16141b", "kind": "text"},
+ {"name": "text-rule mark (dark)", "fg": "#8f8a99", "bg": "#16141b", "kind": "ui"},
+ {"name": "button text on accent (dark)", "fg": "#16141b", "bg": "#b9a3e3", "kind": "text"},
+ {"name": "text on card (dark)", "fg": "#ecebef", "bg": "#1f1c26", "kind": "text"}
+]}
