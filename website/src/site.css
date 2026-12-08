@@ -1,5 +1,6 @@
 /* Clock-hand sheet: paper ground, ink text, one violet accent for the released code rule. */
 :root {
+  --focus-ring: var(--ink);
   --page: #f6f5f1; --card: #ffffff; --ink: #1d1b22; --muted: #57535f; --line: rgba(29, 27, 34, 0.1);
   --accent: #624095; --on-accent: #ffffff; --textrule: #7a7682;
   --head: "Gill Sans", "Gill Sans MT", "Helvetica Neue", Helvetica, sans-serif;
