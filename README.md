@@ -1,5 +1,7 @@
 # LAC's gain over GCLOCK and the MaxDist definition
 
+[Open the interactive study](https://harsh23kashyap.github.io/graph-buffer-maxdist-study/)
+
 An independent study of "LAC" by Korkmaz, Özsu and Daudjee (PVLDB 18(9), 2025, https://cs.uwaterloo.ca/~kdaudjee/LAC.pdf), a buffer replacement policy for graph workloads that weights GCLOCK's counters by how far each cached page sits on disk from its nearest cached neighbour.
 
 ## Question
