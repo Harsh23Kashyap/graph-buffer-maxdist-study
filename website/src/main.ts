@@ -108,11 +108,14 @@ function render(data: StudyData): void {
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
       <h1 id="q">How much does LAC’s cache advantage depend on MaxDist?</h1>
-      <p><strong>At a 10% cache size, GCLOCK incurred 1.21 times as many page faults as LAC with the code’s MaxDist rule. With the paper’s rule, the ratio fell to 1.02.</strong></p>
+      <p>On the same <strong>50,000 graph queries</strong> at 10% cache capacity, GCLOCK incurred <strong>1.213×</strong> LAC’s page faults using the released MaxDist rule and <strong>1.015×</strong> using the rule described in the paper.</p>
+      <p><a class="action" href="#bench">Compare cache sizes and MaxDist rules</a></p>
+      <details>
+        <summary>See the original comparison and matched baseline</summary>
       <p class="paper-result"><span class="tag">The paper</span> Figure 7a reports that on the AMAZON graph with FR-ALL queries, GCLOCK takes about ${cases.map((c) => c.figure_7a).join(", ")} times as many page faults as LAC at ${sizes.join(", ")}% cache.</p>
       <p class="finding"><span class="tag">Our reproduction</span> A Python reimplementation on the first 50,000 queries of the released trace gives ${cases.map((c) => `<b class="num">${c.ratio_code}</b>`).join(", ")} with MaxDist as the released code sets it. A clean rerun reproduced every fault count exactly in 12 of 12 configurations.</p>
       <p class="control"><span class="tag">Control</span> GCLOCK runs on the same trace, layout and cache sizes, so each ratio compares the two policies on identical input.</p>
-      <p><a class="action" href="#bench">Compare cache sizes and MaxDist rules</a></p>
+      </details>
     </div>
     <aside class="saved" aria-labelledby="saved-h">
       <h2 id="saved-h">Saved case: 10% cache, released code rule</h2>
